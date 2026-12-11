@@ -1,0 +1,110 @@
+**********************************************************************************************
+********** STAY ATTENTIVE TO GAME GOING VIRAL AND BE PREPARED IN CASE IT HAPENS !!!!!
+
+IDEA: add a computer in the corner that is a log room computer, that processes logs and has a prompt but for the game itself! like texture error messages etc
+or any logs pertaining to the game engine itself etc
+
+IDEA: puzzles where player has to decrypt text etc. maybe alien language puzzles. start with simple decruptions like A becomes A-1 in ascii etc
+
+IDEA: after solving a puzzle in the computer, you now have an xray type vision where you can see things you couldnt see before etc, like doors, items!
+
+add multiplayer so players can chat to each other etc? maybe solve puzzles together or hack each other
+
+create rooms where each wall is a full computer screen etc
+
+add locked doors, so that one computer is far away and player needs to network with another previous computer etc.
+
+make it possible to set the outside environment: space, blue skies, etc
+perhaps a few sets like spaceship, house, factory etc
+
+game where you are in a kind of room with computers and servers. perhaps vintage computers?
+you program the computers etc
+programming the computer(s) may have consequences in the real world from simple control light changing lights
+to perhaps changing the parameters of the world itself.
+make a thing where the player can find the solutions or tips for the puzzles, but only if they slowly hack the files in the server etc
+add graphs and statistics etc
+make it also an educational game where one learns to program and learns maths!
+add sol-1 emulator, c compiler maybe, assembler
+player can write and run programs
+have a computer mainframe with a panel.
+maybe build circuits
+
+ADD A FLYING DRONE FRIEND THAT ALWAYS HELPS AND FLIES AROUND YOU
+
+ADD TIC-80 OPEN SOURCE CONSOLE TO ONE OF THE COMPUTERS?
+OR PERHAPS CREATE A FANTASY CONSOLE INSIDE THE GAME? MY OWN?
+in either case we need a screen where players can code a game!
+Genius Feature: In-Game OS Progression
+
+or ad games like elite etc - make my own mini games and add
+have a crt in the corner etc
+
+maybe create virtual game screen with monsters coming like vampire survivors,
+and you program your guns etc, to kill the monsters?
+you gey money to buy faster computers etc?
+or make monsters live coming at the player, into the base
+
+maybe add lua scripting of some sort?
+
+maybe create escape room game where player writes programs and investigate HOW to write programs to open doors,solve pizzles etc to escape?
+
+game can have 2 modes, one story/puzzle and the other creative mode.
+maybe various rooms/levels so engine can cope. each level loaded independently
+
+
+
+
+Start with primitive machine.
+Later unlock:
+floppy disks
+networking
+graphics
+bots
+multitasking
+floating point unit
+GPU card
+buy more memory?
+or find more
+
+People LOVE progression.
+
+Perfect For Your Engine
+
+Because you already have first-person 3D:
+
+Build immersive tactile spaces:
+terminals glowing in dark rooms
+humming machinery
+CRT screens
+flickering lights
+doors opening after code compile succeeds
+
+This can feel amazing in a small map.
+
+
+
+
+================================================================================
+game where you can grow plants, buy seeds, grow, sell etc
+and be able to import or create new plants into the game!  plants the game doesnt have but you love.
+watching plants and trees grow etc, get polynated by bees, eaten by animals etc
+
+===========================================================================
+
+make a meme game kinda like megabonk but with meme bosses like stonks head, vance thank you etc
+
+
+
+GAME TESTINGl
+TEST ON MULTIPLE PCS, CPUS ETC
+SEND TO A FEW PEOPLE TO TEST
+
+
+
+
+    /* if object just rendered was a skybox, then paint sun over it */
+    if(object->object_type == OBJECT_TYPE_SKYBOX){
+      /* skybox MUST be the first object/mesh rendered.  after that we reset all zbuffer values to 0.0 so anything can be rendered on top of the skybox */
+      memset(zbuffer, 0x00, total_buffer_pixels * sizeof(uint32_t)); /* zbuffer is made of floats and 0x00000000 = 0.0 */
+      render_sun();
+    }
